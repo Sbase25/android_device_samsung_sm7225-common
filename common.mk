@@ -305,7 +305,6 @@ PRODUCT_PACKAGES += \
 # RIL
 PRODUCT_PACKAGES += \
     secril_config_svc \
-    sehradiomanager
 
 # S Pen
 ifeq ($(TARGET_IS_TABLET),true)
@@ -373,3 +372,20 @@ $(call inherit-product, vendor/samsung/sm7225-common/sm7225-common-vendor.mk)
 # Vendor binder service manager (Android 17 only adds it for shipping API <= 29)
 PRODUCT_PACKAGES += \
     vndservicemanager
+
+# Media: hardware video via OMX (the stock A526B firmware ships no QTI Codec2 service)
+PRODUCT_PACKAGES += \
+    android.hardware.media.omx@1.0-service \
+    libc2dcolorconvert \
+    libmm-omxcore \
+    libOmxCore \
+    libOmxVdec \
+    libOmxVenc \
+    libstagefrighthw
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/media/media_codecs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs.xml \
+    $(LOCAL_PATH)/configs/media/media_codecs_performance.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_performance.xml
+
+PRODUCT_VENDOR_PROPERTIES += \
+    debug.stagefright.omx_default_rank=0
