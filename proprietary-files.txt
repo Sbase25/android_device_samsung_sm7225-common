@@ -677,3 +677,8 @@ vendor/etc/xtra_root_cert.pem
 # Overgrowth: deps of prebuilts (A526B stock, arch-aware)
 vendor/lib/liblowi_client.so
 vendor/lib64/liblowi_client.so
+
+# Camera - Samsung to Qualcomm calibration conversion (lens shading / AWB OTP)
+vendor/lib/libsec2qc_conversion.so
+vendor/lib64/libsec2qc_conversion.so
+vendor/lib64/camera/com.qti.eeprom.n24s64b_imx616.so
