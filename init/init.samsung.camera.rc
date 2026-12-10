@@ -258,3 +258,8 @@ on boot
     mkdir /mnt/vendor/efs/camera
     chown system system /mnt/vendor/efs/camera
     chmod 0775 /mnt/vendor/efs/camera
+
+# Stop camera first, so it cannot stall init while it stops all services
+on shutdown
+    stop cameraserver
+    stop vendor.camera.provider

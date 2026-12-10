@@ -6,3 +6,5 @@ allow hal_power_default { vendor_sysfs_touchscreen vendor_sysfs_touchscreen_writ
 
 allow hal_power_default vendor_sysfs_sensors:dir search;
 allow hal_power_default vendor_sysfs_sensors:file { open write };
+allow hal_power_default sysfs_batteryinfo:dir search;
+allow hal_power_default sysfs_batteryinfo:file r_file_perms;

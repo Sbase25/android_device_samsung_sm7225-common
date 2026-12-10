@@ -233,4 +233,13 @@
 
     <!-- For performance and storage reasons, limit the number of fingerprints per user -->
     <integer name="config_fingerprintMaxTemplatesPerUser">4</integer>
+
+    <!-- Optional IPsec algorithms enabled by this device -->
+    <string-array name="config_optionalIpSecAlgorithms" translatable="false">
+        <item>xcbc(aes)</item>
+        <item>rfc3686(ctr(aes))</item>
+    </string-array>
+
+    <!-- Use the input event device for wired headset jack detection -->
+    <bool name="config_useDevInputEventForAudioJack">true</bool>
 </resources>

@@ -122,3 +122,4 @@
 
 # Overgrowth: legacy ION for stock QSEECom (keymaster TA load)
 /dev/ion    u:object_r:ion_device:s0
+/(vendor|system/vendor)/bin/hw/sec\.android\.hardware\.nfc@1\.2-service                                     u:object_r:hal_nfc_default_exec:s0

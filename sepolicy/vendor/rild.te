@@ -25,3 +25,7 @@ allowxperm rild tun_device:chr_file ioctl { 0x54ca 0x54cb };
 
 set_prop(rild, vendor_data_ko_prop)
 set_prop(rild, vendor_data_shsusr_prop)
+
+# Samsung RIL probes platform properties while starting; reading them is a
+# neverallow for vendor, and the values are not needed.
+dontaudit rild { default_prop system_prop }:file { getattr map open read };

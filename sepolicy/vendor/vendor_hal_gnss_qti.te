@@ -1,0 +1,4 @@
+allow vendor_hal_gnss_qti sysfs_batteryinfo:dir search;
+allow vendor_hal_gnss_qti sysfs_batteryinfo:file rw_file_perms;
+
+dontaudit vendor_hal_gnss_qti system_prop:file { getattr map open read };

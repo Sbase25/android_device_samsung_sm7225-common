@@ -428,6 +428,7 @@ on init
 # FINGERPRINT MASK
 	chown system system /sys/class/lcd/panel/mask_brightness
 	chmod 0660 /sys/class/lcd/panel/mask_brightness
+	write /sys/class/lcd/panel/mask_brightness 486
 
 	chown system system /sys/class/lcd/panel/actual_mask_brightness
 	chmod 0440 /sys/class/lcd/panel/actual_mask_brightness

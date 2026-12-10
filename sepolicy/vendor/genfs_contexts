@@ -125,3 +125,32 @@ genfscon sysfs /devices/platform/soc/980000.i2c/i2c-2/2-0066/wakeup             
 
 # WiFi
 genfscon sysfs /wifi    u:object_r:sysfs_wifi:s0
+
+# a52xq battery / charger (Overgrowth)
+genfscon sysfs /devices/platform/samsung_mobile_device/samsung_mobile_device:battery/power_supply u:object_r:sysfs_batteryinfo:s0
+genfscon sysfs /devices/platform/samsung_mobile_device/samsung_mobile_device:sec-direct-charger/power_supply u:object_r:sysfs_batteryinfo:s0
+genfscon sysfs /devices/platform/soc/984000.i2c/i2c-34/34-0049/sm5714-charger/power_supply u:object_r:sysfs_batteryinfo:s0
+genfscon sysfs /devices/platform/soc/984000.i2c/i2c-34/34-0049/sm5714-fuelgauge/power_supply u:object_r:sysfs_batteryinfo:s0
+genfscon sysfs /devices/platform/soc/984000.i2c/i2c-34/34-0057/power_supply u:object_r:sysfs_batteryinfo:s0
+
+# a52xq wakeups (Overgrowth); a prefix also covers the numbered wakeupNN dirs
+genfscon sysfs /devices/platform/samsung_mobile_device/samsung_mobile_device:battery/power_supply/ac/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/samsung_mobile_device/samsung_mobile_device:battery/power_supply/ac/power/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/samsung_mobile_device/samsung_mobile_device:battery/power_supply/battery/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/samsung_mobile_device/samsung_mobile_device:battery/power_supply/battery/power/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/samsung_mobile_device/samsung_mobile_device:battery/power_supply/usb/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/samsung_mobile_device/samsung_mobile_device:battery/power_supply/usb/power/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/samsung_mobile_device/samsung_mobile_device:battery/power_supply/wireless/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/samsung_mobile_device/samsung_mobile_device:battery/power_supply/wireless/power/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/samsung_mobile_device/samsung_mobile_device:sec-direct-charger/power_supply/sec-direct-charger/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/samsung_mobile_device/samsung_mobile_device:sec-direct-charger/power_supply/sec-direct-charger/power/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/984000.i2c/i2c-34/34-0049/sm5714-charger/power_supply/otg/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/984000.i2c/i2c-34/34-0049/sm5714-charger/power_supply/otg/power/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/984000.i2c/i2c-34/34-0049/sm5714-charger/power_supply/sm5714-charger/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/984000.i2c/i2c-34/34-0049/sm5714-charger/power_supply/sm5714-charger/power/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/984000.i2c/i2c-34/34-0049/sm5714-fuelgauge/power_supply/sm5714-fuelgauge/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/984000.i2c/i2c-34/34-0049/sm5714-fuelgauge/power_supply/sm5714-fuelgauge/power/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/984000.i2c/i2c-34/34-0057/power_supply/pca9468-charger/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/984000.i2c/i2c-34/34-0057/power_supply/pca9468-charger/power/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/samsung_mobile_device/samsung_mobile_device:hall_ic/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/0.etspi,et7xx/wakeup u:object_r:sysfs_wakeup:s0
