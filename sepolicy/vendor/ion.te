@@ -1,0 +1,10 @@
+# 4.19 kernel: buffers come from /dev/ion, there is no /dev/dma_heap.
+allow {
+    hal_audio_default
+    hal_camera_default
+    hal_fingerprint_default
+    hal_gatekeeper_default
+    hal_graphics_allocator_default
+    mediacodec
+    vendor_hal_drm_widevine
+} ion_device:chr_file { getattr ioctl open read };

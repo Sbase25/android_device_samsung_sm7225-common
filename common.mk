@@ -389,3 +389,13 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_VENDOR_PROPERTIES += \
     debug.stagefright.omx_default_rank=0
+
+# Seccomp
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/seccomp/mediacodec.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/mediacodec.policy
+
+# IMS
+$(call inherit-product, hardware/lineage/generic-ims/ims.mk)
+
+PRODUCT_PACKAGES += \
+    CarrierSettingsOverlayCommon

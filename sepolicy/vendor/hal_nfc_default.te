@@ -5,3 +5,5 @@ allow hal_nfc_default vendor_nfc_vendor_data_file:dir create_dir_perms;
 add_hwservice(hal_nfc_default, hal_nfc_hwservice)
 
 get_prop(hal_nfc_default, vendor_sec_nfc_prop)
+
+dontaudit hal_nfc_default default_prop:file { getattr map open read };

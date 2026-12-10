@@ -182,9 +182,9 @@ ro.hardware.keystore=mdfpp
 ro.hardware.keystore_desede=true
 
 # Media
-debug.stagefright.c2inputsurface=-1
+debug.stagefright.c2inputsurface=0
 media.settings.xml=/vendor/etc/media_profiles_V1_0.xml
-vendor.media.omx=0
+vendor.media.omx=1
 
 # NFC
 ro.vendor.nfc.feature.chipname=NXP_SN100U

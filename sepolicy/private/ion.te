@@ -1,0 +1,11 @@
+# 4.19 kernel: buffers come from /dev/ion, there is no /dev/dma_heap.
+allow {
+    appdomain
+    cameraserver
+    bootanim
+    mediaserver
+    mediaswcodec
+    shell
+    surfaceflinger
+    system_server
+} ion_device:chr_file { getattr ioctl open read };

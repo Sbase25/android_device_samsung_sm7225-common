@@ -197,5 +197,3 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 # Overgrowth: stock QCOM/Samsung blobs (QSEECom, adsprpc, gralloc) need the real legacy libion, not the A17 stub
 $(call soong_config_set_bool,libion,legacy_impl,true)
 
-# OGDEBUG permissive
-BOARD_KERNEL_CMDLINE += androidboot.selinux=permissive
