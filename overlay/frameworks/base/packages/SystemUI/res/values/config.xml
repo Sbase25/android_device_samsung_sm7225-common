@@ -25,4 +25,9 @@
 
     <!-- Doze: does this device support STATE_DOZE_SUSPEND?  -->
     <bool name="doze_suspend_display_state_supported">true</bool>
+
+    <!-- Show the wired headset icon; AOSP hides it by default. -->
+    <string-array name="config_statusBarIconsToExclude" translatable="false">
+        <item>@*android:string/status_bar_rotate</item>
+    </string-array>
 </resources>

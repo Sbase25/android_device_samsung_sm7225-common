@@ -11,3 +11,6 @@ set_prop(vendor_init, vendor_ssr_prop)
 
 dontaudit vendor_init cache_file:dir search;
 dontaudit vendor_init default_prop:file read;
+
+# init.*.rc sets tas.smartamp.disable and media.settings.xml, both unlabelled.
+dontaudit vendor_init default_prop:property_service set;
