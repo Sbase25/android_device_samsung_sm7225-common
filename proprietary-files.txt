@@ -506,7 +506,7 @@ vendor/lib64/libsecnativefeature.so
 vendor/bin/factory.ssc
 vendor/bin/sscrpcd
 vendor/etc/init/vendor.sensors.sscrpcd.rc
-vendor/etc/sensors/hals.conf
+-vendor/etc/sensors/hals.conf
 vendor/etc/sensors/sns_reg_config
 vendor/lib64/libnanopb.so
 vendor/lib64/libsensorslog.so

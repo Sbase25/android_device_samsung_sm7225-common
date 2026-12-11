@@ -17,3 +17,5 @@ allow hal_fingerprint_default vendor_sysfs_display:file r_file_perms;
 allow hal_fingerprint_default vendor_sysfs_touchscreen:dir r_dir_perms;
 allow hal_fingerprint_default vendor_sysfs_touchscreen_writable:file rw_file_perms;
 allow hal_fingerprint_default fp_sensor_device:chr_file rw_file_perms;
+
+r_dir_file(hal_fingerprint_default, sysfs_batteryinfo)
