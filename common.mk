@@ -162,6 +162,11 @@ PRODUCT_PACKAGES += \
     SamsungDoze
 endif
 
+# Power off alarm
+PRODUCT_PACKAGES += \
+    SamsungPowerOffAlarm \
+    vendor.samsung.poweroffalarm
+
 # DRM
 PRODUCT_PACKAGES += \
     android.hardware.drm-service.clearkey \
@@ -305,6 +310,7 @@ PRODUCT_PACKAGES += \
 # RIL
 PRODUCT_PACKAGES += \
     secril_config_svc \
+    sehradiomanager
 
 # S Pen
 ifeq ($(TARGET_IS_TABLET),true)

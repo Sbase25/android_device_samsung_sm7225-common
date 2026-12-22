@@ -162,6 +162,10 @@ vendor/lib64/libsnsdiaglog.so
 vendor/lib64/libstork_shared.so
 vendor/lib64/libswregistrationalgo.so
 vendor/lib64/libuniplugin.so
+vendor/lib64/libarcsoft_super_night_raw.so
+vendor/lib64/libremosaiclib.so
+vendor/lib64/libsuper_night_interface.so
+vendor/lib64/libvdis_interface.so
 vendor/lib64/libvdis_core.so
 vendor/lib64/libvideobeauty.arcsoft.so
 vendor/lib64/libvideobeauty_interface.so

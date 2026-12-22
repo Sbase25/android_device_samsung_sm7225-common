@@ -1,0 +1,5 @@
+# Power off alarm
+set_prop(system_app, system_sapa_alarm_prop)
+
+# Camera: 64 MP switch
+set_prop(system_app, system_camera_64mp_prop)

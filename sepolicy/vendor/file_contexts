@@ -123,3 +123,7 @@
 # Overgrowth: legacy ION for stock QSEECom (keymaster TA load)
 /dev/ion    u:object_r:ion_device:s0
 /(vendor|system/vendor)/bin/hw/sec\.android\.hardware\.nfc@1\.2-service                                     u:object_r:hal_nfc_default_exec:s0
+
+# Power off alarm
+/dev/power_on_alarm                                              u:object_r:power_on_alarm_device:s0
+/vendor/bin/hw/vendor\.samsung\.poweroffalarm                    u:object_r:poweroffalarm_exec:s0

@@ -1,0 +1,11 @@
+type poweroffalarm, domain;
+type poweroffalarm_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(poweroffalarm)
+
+allow poweroffalarm power_on_alarm_device:chr_file rw_file_perms;
+allow poweroffalarm sysfs_rtc:dir r_dir_perms;
+allow poweroffalarm sysfs_rtc:file r_file_perms;
+allow poweroffalarm self:global_capability_class_set sys_boot;
+
+get_prop(poweroffalarm, system_sapa_alarm_prop)

@@ -5,3 +5,6 @@ allow init sec_efs_file:dir mounton;
 allow init spu_file:dir mounton;
 
 allow init proc_last_kmsg:file setattr;
+
+# Camera: 64 MP switch bind mounts the CamX override settings
+allow init vendor_configs_file:file mounton;

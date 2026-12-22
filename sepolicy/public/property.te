@@ -1,2 +1,8 @@
 system_public_prop(sec_camera_prop)
 system_public_prop(sns_camera_light_prop)
+
+# Power off alarm
+system_public_prop(system_sapa_alarm_prop)
+
+# Camera: 64 MP switch
+system_public_prop(system_camera_64mp_prop)

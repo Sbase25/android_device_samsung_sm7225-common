@@ -1,0 +1,18 @@
+on boot
+    chown system system /dev/power_on_alarm
+    chmod 0600 /dev/power_on_alarm
+
+service vendor.poweroffalarm-set /vendor/bin/hw/vendor.samsung.poweroffalarm set
+    user system
+    group system
+    disabled
+    oneshot
+
+on property:sys.sapa.alarm=*
+    restart vendor.poweroffalarm-set
+
+service vendor.poweroffalarm-lpm /vendor/bin/hw/vendor.samsung.poweroffalarm lpm
+    class charger
+    user system
+    group system
+    capabilities SYS_BOOT

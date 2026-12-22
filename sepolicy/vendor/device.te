@@ -27,3 +27,6 @@ type tz_device, dev_type;
 
 # UART device
 type ttyhs_device, dev_type;
+
+# Power off alarm
+type power_on_alarm_device, dev_type;

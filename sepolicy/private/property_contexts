@@ -21,3 +21,9 @@ ro.factory.sensor.                               u:object_r:exported_system_prop
 
 # Thermal
 dev.sdhms.thermal.hv                             u:object_r:exported_system_prop:s0
+
+# Power off alarm
+sys.sapa.alarm                                   u:object_r:system_sapa_alarm_prop:s0 exact string
+
+# Camera: 64 MP switch
+persist.sys.camera.64mp                          u:object_r:system_camera_64mp_prop:s0 exact bool

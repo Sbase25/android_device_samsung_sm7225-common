@@ -21,6 +21,28 @@ def FullOTA_Assertions(info):
   OTA_Assertions(info, info.input_zip)
   return
 
+# TWRP does not set ro.boot.dynamic_partitions, so backuptool (addon.d) and
+# GApps installers cannot map the dynamic partitions. Set it for the rest of
+# the recovery session before backuptool runs. LineageOS Recovery already
+# sets the property: no-op there.
+TWRP_DYNAMIC_PARTITIONS_FIX = """#!/system/bin/sh
+if [ "$(getprop ro.boot.dynamic_partitions)" != "true" ]; then
+  setprop ro.boot.dynamic_partitions true
+fi
+exit 0
+"""
+
+def FullOTA_InstallBegin(info):
+  common.ZipWriteStr(info.output_zip, "install/bin/twrp_dynamic_partitions.sh",
+                     TWRP_DYNAMIC_PARTITIONS_FIX)
+  info.script.AppendExtra(
+      'package_extract_file("install/bin/twrp_dynamic_partitions.sh", '
+      '"/tmp/twrp_dynamic_partitions.sh");')
+  info.script.AppendExtra(
+      'set_metadata("/tmp/twrp_dynamic_partitions.sh", "uid", 0, "gid", 0, "mode", 0755);')
+  info.script.AppendExtra('run_program("/tmp/twrp_dynamic_partitions.sh");')
+  return
+
 def FullOTA_InstallEnd(info):
   OTA_InstallEnd(info)
   return

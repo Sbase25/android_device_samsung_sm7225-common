@@ -93,7 +93,6 @@ BOARD_ROOT_EXTRA_FOLDERS += \
 
 # File systems
 BOARD_CACHEIMAGE_FILE_SYSTEM_TYPE := ext4
-BOARD_SYSTEM_EXTIMAGE_FILE_SYSTEM_TYPE := ext4
 BOARD_SYSTEMIMAGE_FILE_SYSTEM_TYPE := ext4
 BOARD_ODMIMAGE_FILE_SYSTEM_TYPE := ext4
 BOARD_PRODUCTIMAGE_FILE_SYSTEM_TYPE := ext4
@@ -106,13 +105,16 @@ TARGET_USERIMAGES_USE_EXT4           := true
 # Partitions
 -include vendor/lineage/config/BoardConfigReservedSize.mk
 
-BOARD_QTI_DYNAMIC_PARTITIONS_PARTITION_LIST := system system_ext odm product vendor
+BOARD_QTI_DYNAMIC_PARTITIONS_PARTITION_LIST := system odm product vendor
 BOARD_QTI_DYNAMIC_PARTITIONS_SIZE := $(shell echo $$(($(BOARD_SUPER_PARTITION_SIZE) - 4194304))) # (BOARD_SUPER_PARTITION_SIZE - "reasonable overhead of 4 MiB")
 BOARD_SUPER_PARTITION_GROUPS := qti_dynamic_partitions
 
 BOARD_FLASH_BLOCK_SIZE := 262144 # (BOARD_KERNEL_PAGESIZE * 64)
 
-TARGET_COPY_OUT_SYSTEM_EXT := system_ext
+# Keep system_ext inside system, like stock. Recoveries built for stock
+# (TWRP, OrangeFox) do not know a separate system_ext partition, so GApps
+# installers fail to mount it.
+TARGET_COPY_OUT_SYSTEM_EXT := system/system_ext
 TARGET_COPY_OUT_ODM := odm
 TARGET_COPY_OUT_PRODUCT := product
 TARGET_COPY_OUT_VENDOR := vendor

@@ -14,3 +14,9 @@ dontaudit vendor_init default_prop:file read;
 
 # init.*.rc sets tas.smartamp.disable and media.settings.xml, both unlabelled.
 dontaudit vendor_init default_prop:property_service set;
+
+# Power off alarm
+get_prop(vendor_init, system_sapa_alarm_prop)
+
+# Camera: 64 MP switch
+get_prop(vendor_init, system_camera_64mp_prop)
